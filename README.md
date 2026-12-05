@@ -1,3 +1,11 @@
+# The World on One Day — Friday 4 December 2026
+
+[![make.fun](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/c/news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/Heru1933/news-image-20261204-acct066/rank.svg)](https://make.fun/c/news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/Heru1933/news-image-20261204-acct066/reward.svg)](https://make.fun/c/news-image-20261204)
+
+Bounty page: [make.fun/news-image-20261204](https://make.fun/bounty/news-image-20261204)
+
 # Friday 4 December 2026, on one page
 
 One picture, forty-two stories: the whole of Friday 4 December 2026
