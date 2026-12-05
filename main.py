@@ -61,6 +61,8 @@ def deliver(source: Path, target_dir: Path) -> Path:
             writer.write(block)
     if digest_of(target) != digest_of(source):
         raise ValueError("delivered copy does not match the source image")
+    if target.stat().st_size != source.stat().st_size:
+        raise ValueError("delivered copy has the wrong size")
     return target
 
 
