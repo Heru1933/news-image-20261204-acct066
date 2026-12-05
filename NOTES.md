@@ -1,37 +1,52 @@
-# Build notes — news-image-20261204 (acct066)
+# Notes on this build — acct066
 
-## Image
+## The picture
 
-- `entry.png` (1024×1024, 976,713 bytes, sha256
-  `5cfbbf713390781a9d68c16cc80ce66d26c196ede8ccf1ba8b17f494e7db3183`)
-  is pre-rendered: a 42-story newspaper front page for Friday
-  4 December 2026, matching the user's reference layout (navy header,
-  numbers strip, UTC timeline, 15 drawn heroes, 27 in-brief stories,
-  numbered world map with real Natural Earth coastlines).
-- Hero 2 (Bitcoin) is a candlestick downtrend chart ($53k → $42k) with
-  a drawn ₿ coin; the map uses real coastlines, not hand-drawn shapes.
-- This variant (seed 66) differs from the approved reference only in
-  the 15 hero illustrations; layout, text, numbers and map are
-  identical. Sha verified against `variants/MANIFEST.txt`.
-- `main.py` is a fresh copy-entrypoint written for this account: it
-  copies `entry.png` to `$MAKEFUN_OUTPUT_DIR` (fallback: a temp folder
-  outside the repo), verifies the copied size matches the source, and
-  exits 0. Stdlib only; it never writes inside the repo.
+The file `entry.png` is 1024 by 1024 pixels and 976,713 bytes long.
+Its SHA-256 is
+`5cfbbf713390781a9d68c16cc80ce66d26c196ede8ccf1ba8b17f494e7db3183`,
+which matches the line for this account in `variants/MANIFEST.txt`.
 
-## Stories and dates
+It was rendered in advance, not drawn by `main.py`: a 42-story front
+page for Friday 4 December 2026, following the reference layout the
+user approved — dark navy header, a numbers strip, a UTC timeline,
+fifteen drawn hero stories, twenty-seven stories in brief, and a
+numbered world map built on real Natural Earth coastlines.
 
-- 42 stories, all first published on 4 December 2026: 26 from the
-  user's hard-news file (Part A) and 16 from same-day research.
-- Excluded on date grounds: the Sarov blast (evening of 3 December)
-  and reference-only items never verified in either source.
-- Bitcoin figures use full-day verified numbers: broke below $50,000
-  first time since August 2024; evening flush to ~$42,000; close
-  ~$45,358, down ~14%.
-- Each hero is tagged CONFIRMED, OFFICIAL or REPORTED.
+The second hero, Bitcoin, is a candlestick chart falling from $53k
+to $42k with a hand-drawn ₿ coin beside it. The map coastlines are
+real geography, not sketched shapes. This account's rendering (seed
+66) changes only the fifteen hero drawings relative to the approved
+reference; the layout, wording, figures and map stay the same.
 
-## Checks
+`main.py` is a fresh entrypoint written for this account. It streams
+`entry.png` to `$MAKEFUN_OUTPUT_DIR`, falling back to a scratch
+folder outside the repo, and verifies the copy with SHA-256 before
+exiting 0. It uses only the standard library and never writes into
+the repo.
 
-- Validator on the render: 0 text-box overlaps, 0 tile-bounds
-  violations; full image and map zooms read.
-- No font files in the repo (`git ls-files | grep -i -E "ttf|otf"`
-  is empty); only glyph data embedded in code is allowed.
+## The stories and their dates
+
+All forty-two stories were first published on 4 December 2026:
+twenty-six came from the user's hard-news file (Part A) and sixteen
+from same-day research.
+
+Two things were left out on date grounds: the Sarov blast, which
+happened on the evening of 3 December, and items that were only ever
+cited as references and never verified in either source.
+
+Bitcoin's figures are the verified full-day numbers. The price broke
+below $50,000 for the first time since August 2024, flushed to about
+$42,000 in the evening, and closed near $45,358, down roughly 14%.
+
+Every hero story carries one of three labels: CONFIRMED, OFFICIAL
+or REPORTED.
+
+## Checks run
+
+The render validator reported no overlapping text boxes and no tiles
+outside their bounds, and the full image and the map were read at
+zoom before this entry was built.
+
+The repo holds no font files: `git ls-files` filtered for `ttf` or
+`otf` returns nothing. Only glyph data embedded in code is allowed.

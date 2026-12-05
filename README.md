@@ -1,42 +1,53 @@
-# The World on One Day — Friday 4 December 2026
+# Friday 4 December 2026, on one page
 
-A one-image newspaper summing up 4 December 2026 in 42 stories.
+One picture, forty-two stories: the whole of Friday 4 December 2026
+as a single newspaper front page, 1024 by 1024 pixels.
 
-Bounty page: [make.fun/news-image-20261204](https://make.fun/bounty/news-image-20261204)
+Competition page: https://make.fun/bounty/news-image-20261204
 
-## The image
+## What is on the page
 
-`entry.png` — 1024×1024 newspaper front page:
+The masthead reads THE WORLD ON ONE DAY, dated Friday 4 December
+2026, and promises 42 stories, 15 of them drawn and 27 in brief,
+with every time given in UTC.
 
-- Masthead: "THE WORLD ON ONE DAY" — Friday 4 December 2026 —
-  42 stories · 15 drawn · 27 in brief · all times UTC.
-- **Friday in numbers** strip: 62 dead (Papua) · −6,000 US jobs ·
-  6.0% RBI repo rate · $42k Bitcoin low · 500 troops to Gaza ·
-  14m hit by the Woolworths cyberattack.
-- **Friday in UTC** timeline: 04:30 RBI · 07:22 Papua · 13:30 US jobs ·
-  18:05 Bitcoin · 20:49 Gaza.
-- **15 drawn heroes** (3 large with WHY IT MATTERS, 12 small), each
-  tagged CONFIRMED, OFFICIAL or REPORTED: Kyiv strike, Bitcoin crash,
-  Papua riots, US jobs, RBI hike, Bolton sentencing, F-16 rescue,
-  Duterte trial, Kim's return, Gaza force, Yoon sentence, Hezbollah
-  clashes, Woolworths attack, Estonia warning, Bougainville vote.
-- **Also on Friday 4 December**: 27 further stories in three columns.
-- **Where it happened**: numbered world map (pins 1–15, dots 16–42)
-  with real Natural Earth coastlines.
-- **Date check** bar and **How sure** legend; sources footer.
+Under it, a strip called Friday in numbers: 62 people dead in Papua,
+6,000 US jobs lost, the RBI repo rate at 6.0%, Bitcoin down to $42k,
+500 troops heading to Gaza, and 14 million people affected by the
+Woolworths cyberattack.
 
-All illustrations are drawn (no faces, victims, blood, or real logos).
-This account's variant differs from the other accounts' only in the
-15 hero illustrations; layout, text, numbers and map are identical.
+A timeline called Friday in UTC marks five moments: the RBI decision
+at 04:30, Papua at 07:22, US jobs at 13:30, Bitcoin at 18:05, and
+Gaza at 20:49.
 
-## Run it
+Fifteen stories get drawn pictures — three large ones that carry a
+WHY IT MATTERS box, twelve smaller ones. Each is labelled CONFIRMED,
+OFFICIAL or REPORTED. They cover the Kyiv strike, the Bitcoin crash,
+the Papua riots, US jobs, the RBI hike, the Bolton sentencing, the
+F-16 rescue, the Duterte trial, Kim's return, the Gaza force, the
+Yoon sentence, the Hezbollah clashes, the Woolworths attack, the
+Estonia warning and the Bougainville vote.
+
+The remaining twenty-seven stories run in three columns under the
+heading Also on Friday 4 December. A world map titled Where it
+happened pins the fifteen drawn stories (numbered 1–15) and dots the
+rest (16–42) onto real Natural Earth coastlines. A date-check bar, a
+How sure legend and a sources footer close the page.
+
+Every picture is drawn by hand in code. There are no faces, no
+victims, no blood and no real logos. This account's picture differs
+from the other accounts' versions only in the fifteen hero drawings;
+the layout, the words, the figures and the map are the same.
+
+## Running it
 
 ```sh
 python3 main.py
 ```
 
-Copies `entry.png` to `$MAKEFUN_OUTPUT_DIR` (or a temp folder outside
-this repo when unset) and exits 0. Stdlib only.
+That streams `entry.png` into `$MAKEFUN_OUTPUT_DIR` (or a scratch
+folder outside the repo if that variable is unset), checks the copy
+byte for byte, and exits 0. Standard library only.
 
 ## License
 
